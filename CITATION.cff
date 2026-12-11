@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the specific paper and version used."
+type: dataset
+title: "SapienCX Independent Research"
+authors:
+  - family-names: Gordon
+    given-names: Thomas
+repository-code: "https://github.com/OZYMANDIAS2020/SapienCX-Research"
+url: "https://sapiencx.com/publications/"
+date-released: 2026-12-11
+references:
+  - type: article
+    title: "Structure, Monotonicity, and Sharp Bounds for Optimal Supports in Discrete Moment Problems"
+    authors:
+      - family-names: Gordon
+        given-names: Thomas
+    doi: "10.5281/zenodo.25106743"
+    year: 2026
+    month: 12
+    version: "0.7"
+  - type: article
+    title: "Rotation speeds and side-to-side asymmetry in NGC 3109: A reproducibility study"
+    authors:
+      - family-names: Gordon
+        given-names: Thomas
+    doi: "10.5281/zenodo.25107162"
+    year: 2026
+    month: 12
+    version: "1"

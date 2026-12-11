@@ -1,0 +1,40 @@
+name: Scientific criticism
+description: Submit a specific scientific or methodological criticism
+title: "[Criticism] "
+labels: ["scientific-criticism"]
+body:
+  - type: dropdown
+    id: paper
+    attributes:
+      label: Paper
+      options:
+        - Paper 001 — discrete moment problems
+        - Paper 002 — NGC 3109 reproducibility study
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Exact location
+      description: Version, page, section, equation, figure, or table.
+    validations:
+      required: true
+  - type: textarea
+    id: criticism
+    attributes:
+      label: Criticism
+      description: State the claim and the specific concern.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and references
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Expected effect on conclusions
+    validations:
+      required: true

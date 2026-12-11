@@ -1,0 +1,40 @@
+name: Correction or retraction request
+description: Report a potentially material error or rights concern
+title: "[Correction] "
+labels: ["correction-request"]
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper and version
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Exact location
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Claimed error
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+    validations:
+      required: true
+  - type: dropdown
+    id: requested
+    attributes:
+      label: Requested outcome
+      options:
+        - Author response
+        - Metadata correction
+        - Corrected manuscript version
+        - Retraction review
+    validations:
+      required: true

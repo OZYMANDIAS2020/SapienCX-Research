@@ -1,0 +1,35 @@
+{
+  "name": "SapienCX Independent Research",
+  "publisher": "SapienCX LLC",
+  "url": "https://sapiencx.com/publications/",
+  "updated": "2026-12-11",
+  "reviewStatus": "No independent human peer review registered",
+  "publications": [
+    {
+      "id": "sapiencx-paper-001",
+      "title": "Structure, Monotonicity, and Sharp Bounds for Optimal Supports in Discrete Moment Problems",
+      "author": "Thomas Gordon",
+      "version": "0.7",
+      "type": "preprint",
+      "date": "2026-12-08",
+      "doi": "10.5281/zenodo.25106743",
+      "conceptDoi": "10.5281/zenodo.25106742",
+      "landingPage": "https://sapiencx.com/publications/paper-001/",
+      "pdf": "https://sapiencx.com/publications/paper-001/Paper001.pdf",
+      "sha256": "2696066680c4f8df0c5d46d2b356ea614c00a4baa1eca90b83b94693fd44b516"
+    },
+    {
+      "id": "sapiencx-paper-002",
+      "title": "Rotation speeds and side-to-side asymmetry in NGC 3109: A reproducibility study",
+      "author": "Thomas Gordon",
+      "version": "1",
+      "type": "preprint",
+      "date": "2026-12-09",
+      "doi": "10.5281/zenodo.25107162",
+      "conceptDoi": "10.5281/zenodo.25107161",
+      "landingPage": "https://sapiencx.com/publications/paper-002/",
+      "pdf": "https://sapiencx.com/publications/paper-002/NGC3109-Rotation-and-Asymmetry.pdf",
+      "sha256": "e75066cf34771ed379fb71aad197ac3e64d6c0f7f1dc6b79b5177f7a34c7889f"
+    }
+  ]
+}

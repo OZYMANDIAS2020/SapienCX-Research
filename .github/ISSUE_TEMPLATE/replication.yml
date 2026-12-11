@@ -1,0 +1,35 @@
+name: Replication report
+description: Report an independent reproduction or failed reproduction
+title: "[Replication] "
+labels: ["replication"]
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper and version
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and environment
+      description: Identify the claims, data, code, software, versions, and hardware used.
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Reproduced
+        - Partially reproduced
+        - Not reproduced
+        - Inconclusive
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Methods, results, and public evidence
+    validations:
+      required: true

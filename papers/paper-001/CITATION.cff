@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the preferred paper citation below."
+type: dataset
+title: "Research artifact for SapienCX Paper 001"
+authors:
+  - family-names: Gordon
+    given-names: Thomas
+    affiliation: "SapienCX LLC"
+version: "0.7"
+date-released: 2026-12-08
+url: "https://sapiencx.com/publications/paper-001/"
+license: "CC-BY-NC-ND-4.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25106743"
+preferred-citation:
+  type: article
+  title: "Structure, Monotonicity, and Sharp Bounds for Optimal Supports in Discrete Moment Problems"
+  authors:
+    - family-names: Gordon
+      given-names: Thomas
+      affiliation: "SapienCX LLC"
+  doi: "10.5281/zenodo.25106743"
+  year: 2026
+  month: 12

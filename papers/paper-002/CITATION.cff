@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the preferred paper citation below."
+type: dataset
+title: "Research artifact for SapienCX Paper 002"
+authors:
+  - family-names: Gordon
+    given-names: Thomas
+    affiliation: "SapienCX LLC"
+version: "1"
+date-released: 2026-12-09
+url: "https://sapiencx.com/publications/paper-002/"
+license: "CC-BY-NC-ND-4.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25107162"
+preferred-citation:
+  type: article
+  title: "Rotation speeds and side-to-side asymmetry in NGC 3109: A reproducibility study"
+  authors:
+    - family-names: Gordon
+      given-names: Thomas
+      affiliation: "SapienCX LLC"
+  doi: "10.5281/zenodo.25107162"
+  year: 2026
+  month: 12

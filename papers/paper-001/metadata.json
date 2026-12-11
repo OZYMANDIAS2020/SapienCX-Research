@@ -1,0 +1,17 @@
+{
+  "id": "sapiencx-paper-001",
+  "title": "Structure, Monotonicity, and Sharp Bounds for Optimal Supports in Discrete Moment Problems",
+  "author": [{"name": "Thomas Gordon", "affiliation": "SapienCX LLC"}],
+  "type": "preprint",
+  "version": "0.7",
+  "manuscriptDate": "2026-12-08",
+  "archivePublicationDate": "2026-12-09",
+  "recordTechnicalDate": "2026-12-11",
+  "doi": "10.5281/zenodo.25106743",
+  "conceptDoi": "10.5281/zenodo.25106742",
+  "url": "https://sapiencx.com/publications/paper-001/",
+  "pdf": "https://sapiencx.com/publications/paper-001/Paper001.pdf",
+  "license": "CC-BY-NC-ND-4.0",
+  "peerReviewStatus": "No independent human peer review registered",
+  "sha256": "2696066680c4f8df0c5d46d2b356ea614c00a4baa1eca90b83b94693fd44b516"
+}

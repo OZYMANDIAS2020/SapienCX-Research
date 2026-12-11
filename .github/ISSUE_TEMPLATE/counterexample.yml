@@ -1,0 +1,25 @@
+name: Mathematical counterexample
+description: Submit a counterexample to a theorem, lemma, conjecture, or claimed bound
+title: "[Counterexample] "
+labels: ["counterexample"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Target statement
+      description: Paper, version, theorem/lemma/equation, and page.
+    validations:
+      required: true
+  - type: textarea
+    id: construction
+    attributes:
+      label: Counterexample construction
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification
+      description: Provide exact arithmetic, proof, or independently runnable code.
+    validations:
+      required: true

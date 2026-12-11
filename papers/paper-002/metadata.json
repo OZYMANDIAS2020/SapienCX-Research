@@ -1,0 +1,17 @@
+{
+  "id": "sapiencx-paper-002",
+  "title": "Rotation speeds and side-to-side asymmetry in NGC 3109: A reproducibility study",
+  "author": [{"name": "Thomas Gordon", "affiliation": "SapienCX LLC"}],
+  "type": "preprint",
+  "version": "1",
+  "manuscriptDate": "2026-12-09",
+  "archivePublicationDate": "2026-12-09",
+  "recordTechnicalDate": "2026-12-11",
+  "doi": "10.5281/zenodo.25107162",
+  "conceptDoi": "10.5281/zenodo.25107161",
+  "url": "https://sapiencx.com/publications/paper-002/",
+  "pdf": "https://sapiencx.com/publications/paper-002/NGC3109-Rotation-and-Asymmetry.pdf",
+  "license": "CC-BY-NC-ND-4.0",
+  "peerReviewStatus": "No independent human peer review registered",
+  "sha256": "e75066cf34771ed379fb71aad197ac3e64d6c0f7f1dc6b79b5177f7a34c7889f"
+}
