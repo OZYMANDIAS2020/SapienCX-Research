@@ -13,5 +13,11 @@
   "pdf": "https://sapiencx.com/publications/paper-002/NGC3109-Rotation-and-Asymmetry.pdf",
   "license": "CC-BY-NC-ND-4.0",
   "peerReviewStatus": "No independent human peer review registered",
-  "sha256": "e75066cf34771ed379fb71aad197ac3e64d6c0f7f1dc6b79b5177f7a34c7889f"
+  "sha256": "e75066cf34771ed379fb71aad197ac3e64d6c0f7f1dc6b79b5177f7a34c7889f",
+  "supplement": {
+    "url": "https://zenodo.org/records/25107162/files/NGC3109-Rotation-and-Asymmetry-Supplement%20%281%29.zip?download=1",
+    "md5": "a3e2f57156305ee35030a6866fd12573",
+    "sha256": "bc7d06703031f46aeafb213237164bf64e6c9eeab0511f720575601429d4a45e",
+    "mirrored": false
+  }
 }

@@ -13,5 +13,11 @@
   "pdf": "https://sapiencx.com/publications/paper-001/Paper001.pdf",
   "license": "CC-BY-NC-ND-4.0",
   "peerReviewStatus": "No independent human peer review registered",
-  "sha256": "2696066680c4f8df0c5d46d2b356ea614c00a4baa1eca90b83b94693fd44b516"
+  "sha256": "2696066680c4f8df0c5d46d2b356ea614c00a4baa1eca90b83b94693fd44b516",
+  "supplement": {
+    "url": "https://zenodo.org/records/25106743/files/SapienCX_Paper001_v0_7_HAL_Supplement%20%282%29.zip?download=1",
+    "md5": "343c4425b2356b472fa1dec74b592c0c",
+    "sha256": "36555f8f64f8baeccbb1ec0e8a5af75b07b335200ebfb9583b5dfaa866bd10ad",
+    "mirrored": false
+  }
 }

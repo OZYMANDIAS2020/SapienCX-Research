@@ -10,6 +10,7 @@ Version 1 · Manuscript dated 2026-12-09
 - Public landing page: <https://sapiencx.com/publications/paper-002/>
 - Manuscript: [NGC3109-Rotation-and-Asymmetry.pdf](NGC3109-Rotation-and-Asymmetry.pdf)
 - Canonical supplement: [Zenodo archive](https://zenodo.org/records/25107162/files/NGC3109-Rotation-and-Asymmetry-Supplement%20%281%29.zip?download=1)
+- Evidence checksums: [`EVIDENCE_MANIFEST.md`](EVIDENCE_MANIFEST.md)
 
 The supplement is linked, not mirrored, because it contains source products, code, or materials with potentially distinct rights or provenance.
 

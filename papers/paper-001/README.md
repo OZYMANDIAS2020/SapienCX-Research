@@ -10,6 +10,7 @@ SapienCX Paper 001 · Version 0.7 · Manuscript dated 2026-12-08
 - Public landing page: <https://sapiencx.com/publications/paper-001/>
 - Manuscript: [Paper001.pdf](Paper001.pdf)
 - Canonical supplement: [Zenodo archive](https://zenodo.org/records/25106743/files/SapienCX_Paper001_v0_7_HAL_Supplement%20%282%29.zip?download=1)
+- Evidence checksums: [`EVIDENCE_MANIFEST.md`](EVIDENCE_MANIFEST.md)
 
 The supplement is linked, not mirrored, because its components may have distinct rights or provenance.
 
