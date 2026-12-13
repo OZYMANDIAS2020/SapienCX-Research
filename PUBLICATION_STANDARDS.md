@@ -12,3 +12,6 @@ SapienCX Independent Research uses the following minimum release standard.
 8. **Correction duty.** Material errors are corrected promptly without silently replacing the record. Retractions remain discoverable.
 9. **Machine discovery.** Every paper has a separate landing page, full visible abstract, citation metadata, canonical URL, and direct PDF link.
 10. **No implied endorsement.** Citation, invitation to review, or inclusion in a registry does not imply validation by a third party.
+
+11. **Agent-reviewable release gate.** Every new scientific release must pass the discovery, retrieval, citation, comprehension, criticism, integrity, reproducibility-boundary, and disclosure checks in [AGENT_REVIEW_STANDARD.md](AGENT_REVIEW_STANDARD.md). Existing releases are audited against this standard without changing their archival manuscripts or implying retrospective qualification.
+12. **Independent examination.** Record actual agent execution receipts and failures separately from human peer review. Technical discoverability, indexing submission, successful retrieval, and scientific reproduction are distinct outcomes; do not infer one from another.
